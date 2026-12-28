@@ -3,7 +3,7 @@ module github.com/iris-contrib/middleware/pg
 go 1.27
 
 require (
-	github.com/jackc/pgx/v5 v5.13.0
+	github.com/jackc/pgx/v5 v5.14.0
 	github.com/kataras/golog v0.2.0
 	github.com/kataras/iris/v14 v14.0.0
 	github.com/kataras/pg v1.0.17
@@ -30,7 +30,7 @@ require (
 	github.com/iris-contrib/schema v0.0.7-0.20250208085038-f68827b0bbfa // indirect
 	github.com/jackc/pgpassfile v1.0.0 // indirect
 	github.com/jackc/pgservicefile v0.0.0-20240606120523-5a60cdf6a761 // indirect
-	github.com/jackc/puddle/v2 v2.2.3 // indirect
+	github.com/jackc/puddle/v2 v2.2.4 // indirect
 	github.com/kataras/httpclient v0.2.0 // indirect
 	github.com/kataras/jwt v0.3.0 // indirect
 	github.com/klauspost/compress v1.20.4 // indirect
